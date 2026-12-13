@@ -1,0 +1,534 @@
+===PAGE 1===
+郑州大学·管理学院
+2026-12-8
+制造工程基础
+
+===PAGE 2===
+郑州大学·管理学院
+2026-12-8
+10. 智能制造工程
+
+===PAGE 3===
+School of Management
+什么是智能制造？
+• 8.1 智能制造概论
+
+===PAGE 4===
+School of Management
+• 8.1   2022 BMW Battery - Car Factory Production (BMW Plant Leipzig)
+• 8.2  2022 Kia Sportage Production - Žilina, Slovakia
+• 8.3  中国智造
+• 8.3.1  德国自动化技术领导企业Pilz通俗解读智能工厂
+• 8.3.2 “胖五”火箭发动机核心零部件是这样诞生的
+• 8.3.3  探访中兴通讯5G智能工厂
+• 8.3.4 走进美的、青啤、富士康等15家高科技工厂
+
+===PAGE 5===
+School of Management
+Computational Intelligence
+• Artificial Intelligence (AI)
+• Computational Intelligence (CI)
+• Intelligent Computing (IC)
+•人工智能（Artificial Intelligence，AI）：研究如何让机器表
+现出类似人类的智能。
+•计算智能（Computational Intelligence，CI）：研究如何利用
+仿生、自然启发和自适应计算方法解决复杂问题。
+•智能计算（Intelligent Computing，IC）：强调利用智能化的
+计算方法、算法和计算系统解决复杂计算问题。
+
+===PAGE 6===
+School of Management
+1 Definitions of CI and IC
+• Artificial Intelligence (AI)
+• 定义（广义）：通过对人类智力活动奥秘的探索与记忆思维机理的研究
+• 定义（狭义）：用计算机模型模拟思维功能的科学
+研究方向
+典型技术
+典型应用
+机器学习
+决策树、支持向量机
+预测、分类
+深度学习
+CNN、RNN、Transformer
+图像识别、自然语言处理
+自然语言处理
+大语言模型
+智能问答、文本生成
+计算机视觉
+目标检测、图像分割
+工业质检、自动驾驶
+知识推理
+知识图谱、逻辑推理
+专家系统、辅助决策
+强化学习
+Q-learning、PPO
+智能控制、机器人
+
+===PAGE 7===
+School of Management
+1 Definitions of CI and IC
+一阶逻辑
+命题逻辑
+图灵机
+神经网络
+神经网络硬件
+概率推理
+列表处理语言
+模糊逻辑
+决策树学习
+逻辑编程语言
+混合系统
+自动定理证明
+启发式搜索
+反向传播
+贝叶斯网络
+
+===PAGE 8===
+School of Management
+1 Definitions of CI and IC
+• Computational Intelligence(CI)
+• Computational intelligence (CI) is a set of nature-inspired computational methodologies 
+and approaches to address complex real-world problems to which traditional 
+approaches.
+• 计算智能(CI)是一组自然计算方法和方法解决复杂实际问题的传统方法。
+• Many such real-life problems are not considered to be well-posed problems 
+mathematically, but nature provides many counterexamples of biological systems 
+exhibiting the required function, practically.
+• 许多这样的现实问题并不被认为是适定的数学问题,但是自然生物系统提供了许多反例的
+展示所需的功能,实际上。
+
+===PAGE 9===
+School of Management
+1 Definitions of CI and IC
+• Computational Intelligence(CI)
+• Computational Intelligence provides solutions for such and other complicated problems and 
+inverse problems.
+n
+软计算（Soft Computing, SC ）与硬计算（Hard Computing, HC ）
+[L.A.Zadeh]
+•
+软计算：人工神经网络、进化计算、模糊集理论——非精确算法，即便是对象模型和
+边界条件不够精确和完整也能够得出合理的解，CI本质上讲属于软计算（L. Zadeh）
+•
+硬计算：精确、严格的计算，要求系统的精确模型参数和严格的边界条件
+• 计算智能是依靠生产者提供的数字、数据材料进行加工处理，而不是依赖于知识
+
+===PAGE 10===
+School of Management
+1 Definitions of CI and IC
+• Computational Intelligence(CI)
+• artificial neural networks
+• evolutionary computation
+• fuzzy logic.
+• CI also embraces biologically inspired algorithms such as swarm 
+intelligence and artificial immune systems, which can be seen as a part of 
+evolutionary computation, and includes broader fields such as image 
+processing  data mining, and natural language processing. Furthermore 
+other formalisms: Dempster - Shafer theory, chaos theory and many-valued 
+logic are used in the construction of computational models.
+
+===PAGE 11===
+School of Management
+1 Definitions of CI and IC
+• Computational Intelligence(CI)
+• 重要特征（J. C. Bezdek）
+• 适应性运算能力
+• 计算的容错能力
+• 人脑的计算速度
+• 与人脑一样决策与思维的正确率
+• 重要特征（共识）
+• CI与AI不同，CI主要依赖的是生产者提供的数字材料，而不是依赖于知识，主要借助
+于数字计算方法
+• CI的内容本身具有明显的数值计算信息处理特征
+• CI强调用“计算”的方法来研究和处理智能问题
+• CI概念的积极意义在于促进了基于计算的或基于计算和基于符号物理相结合的各种智
+能理论、模型、方法的综合集成，解决更复杂问题
+计算：在解空间
+进行搜索的过程
+
+===PAGE 12===
+School of Management
+1 Definitions of CI and IC
+• Computational Intelligence(CI)
+• 智能的三个层次（J. C. Bezdek）
+• 第一层次：生物智能（Biological Intelligence, BI）,由大脑中的物理
+化学过程所反映出来的，大脑是BI的物质基础
+• 第二层次：人工智能（Aritificial Intelligence, AI）,非生物的、人造的，
+其基础是符号系统及其处理，并且来源于人的知识和有关数据
+• 第三层次：计算智能（Computational Intelligence, CI）,由计算机通
+过数学计算来实现，它的来源是数值计算以及传感器所得到的数据
+低
+高
+模糊集表示和
+模糊逻辑技术
+非线性和不确定性的问题
+实现途径：数值计算
+
+===PAGE 13===
+School of Management
+2 What can CI do？
+• 智能计算是借助自然界（生物界）规律的启示，根据其规律，设计
+出求解问题的算法。
+• 物理学、化学、数学、生物学、心理学、生理学、神经科学和计算
+机科学等学科的现象与规律都可能成为计算智能算法的基础和思想
+来源。
+• 计算智能是以生物进化的观点认识和模拟智能，是基于结构演化的
+智能。
+• 神经计算（Natural Computation）
+• 模糊计算（Fuzzy Computation）
+• 进化计算（Evolution Computing）
+
+===PAGE 14===
+School of Management
+2 What can CI do？
+• 智能计算算法包括但不局限于：
+• 神经计算：
+• 人工神经网络（Artificial Neural Networks，ANN） 
+• MP
+• BP
+• 模糊计算：模糊逻辑、模糊推理、模糊系统
+• 进化计算：
+• 遗传算法
+• 蚁群优化算法
+• 粒子群算法等
+• （模拟退火算法）
+功能+机理
+
+===PAGE 15===
+School of Management
+2 What can CI do？
+• 模糊计算（Fuzzy Computation）
+• 模糊计算就是用数学手段把人脑对复杂事物进行模糊度量、模糊识别、模
+糊推理、模糊控制和模糊决策的本领移植到电子计算机上来，提高计算机
+的智能信息处理能力。 
+• 1965年美国自动控制论学者L.Zadeh教授开创模糊数学，就迅速与信息理
+论相结合发展成一门新的学科—模糊计算。 
+本质特征是不确定性和不精确性
+模拟人脑非精确、非线性的信息处理能力
+
+===PAGE 16===
+School of Management
+2 What can CI do？
+• 进化计算(Evolution Computing)
+• In computer science, evolutionary computation is a subfield of artificial 
+intelligence (more particularly computational intelligence) that involves 
+continuous optimization and combinatorial optimization problems. Its 
+algorithms can be considered global optimization methods with a 
+metaheuristic or stochastic
+• 自然界所提供的答案是经过长期的进化过程而获得的；
+• 不必非常明确地描述问题的全部特征，只需要根据自然法则来产生新的更好解。
+• 进化计算采用简单的编码技术来表示各种复杂的结构，并通过对一组编码表示进行简
+单的遗传操作和优胜劣汰的自然选择来指导学习和确定搜索的方向。
+• metaheuristic 元启发式方法。一些随机搜索算法诸如进化算法、蚁群算法、
+粒子群算法这类具有启发式框架的智能算法称为元启发式算法。   随机的
+
+===PAGE 17===
+School of Management
+2 What can CI do？
+• Evolutionary computing techniques mostly involve metaheuristic
+元启发式方法 optimization algorithms. Broadly speaking, the field 
+includes:
+• Evolutionary algorithms进化算法
+• Gene expression programming基因表达式编程
+• Genetic algorithm遗传算法
+• Genetic programming遗传规划
+• Evolutionary programming进化编程
+• Evolution strategy进化策略
+• Differential evolution微分进化
+
+===PAGE 18===
+School of Management
+2 What can CI do？
+• Swarm intelligence群体智慧
+• Ant colony optimization蚁群优化
+• Particle swarm optimization粒子群优化
+• Bees algorithm蜜蜂算法
+• Artificial life (also see digital organism)人工生命
+• Artificial immune systems人工免疫系统
+• Cultural algorithms文化算法
+• Harmony search和谐搜索
+• Learning classifier systems学习分类器系统
+• Learnable Evolution Model可学的进化模型
+• Self-organization such as self-organizing maps自组织映射等自组织
+• competitive learning竞争学习
+
+===PAGE 19===
+School of Management
+什么是计算智能？
+计算智能定义：借鉴仿生学思想，基于生物体系的生物进化、细胞网络等机制，用数学语言抽象
+描述的计算方法，用以模仿生物体系和人类的智能机制
+
+===PAGE 20===
+School of Management
+人工神经网络原理介绍
+
+===PAGE 21===
+School of Management
+计算智能方法分类：
+• 1.人工神经网络
+•    前向网络、反馈网络等
+• 2.进化计算
+•   遗传算法、遗传编程、进化规划、进化策略、
+•   差分进化、文化进化、协同进化
+• 3.群体智能
+•   粒子群优化算法、蚁群优化算法
+• 4.模糊系统
+• 5.人工免疫系统
+•   免疫系统的传统观点、克隆选择理论、
+•   危险理论、 网络理论
+
+===PAGE 22===
+School of Management
+人工神经网络原理介绍
+
+===PAGE 23===
+School of Management
+遗传算法流程
+
+===PAGE 24===
+School of Management
+模糊逻辑系统原理图
+
+===PAGE 25===
+School of Management
+人工神经网络优缺点分析
+1.优点：
+   ★与各门现代学科技术紧密合作，相互促进
+     ★工作时具有高速度和潜在高速度
+     ★具有容错和容差能力
+     ★适合于求解难于找到较好的求解规则的问题
+2.缺点：
+     ★难于精确分析神经网络的各项性能指标
+     ★不宜用来求解必须得到正确答案的问题
+     ★不宜用来解决数字计算机解决得很好的问题
+     ★体系结构的通用性差
+
+===PAGE 26===
+School of Management
+进化计算优缺点分析
+1.优点：
+   ★与问题领域无关切快速随机的搜索能力
+     ★搜索从群体出发，具有潜在的并行性，可以进行多个个体的同时比较
+     ★搜索使用评价函数启发，过程简单
+     ★使用概率机制进行迭代，具有随机性
+     ★具有可扩展性，容易与其他算法结合
+2.缺点：
+     ★编程实现比较复杂
+      ★三个算子的参数的选择严重影响解的品质,而目前这些参数的选择大部分是依靠经验. 
+      ★搜索速度比较慢，要得要较精确的解需要较多的训练时间
+      ★算法对初始种群的选择有一定的依赖性
+     ★算法的并行机制的潜在能力没有得到充分的利用
+
+===PAGE 27===
+School of Management
+粒子群优化算法优缺点分析
+1.优点：
+   ★没有交叉和变异计算，依靠粒子速度完成收索，收索速度快
+     ★具有记忆性
+     ★需要调整的参数较少，结构简单，易于工程实现
+     ★采用实数编码，直接由问题的解 决定，问题的变量直接作为粒子的维数
+2.缺点：
+     ★容易陷入局部最优，导致收敛精度低和不易收敛
+     ★不能有效解决离散及组合优化问题
+     ★不能求解一些非直角坐标系描述问题（如：场内粒子运动规律的求解问题）
+
+===PAGE 28===
+School of Management
+计算智能算法的应用
+人工神经网络：
+• ☆分类，其目标是预测输入向量的类别
+• ☆模式匹配，其目标是产生一个最佳关联给定输入向量
+• ☆模式完善，其目标是补全一个给定输入向量缺失的部分
+• ☆优化，其目标是在一个优化问题中找出参数的最优值
+• ☆控制，其目标是在给定一个输入向量的情况下，给出一个恰当动作的建议（如：机器人控
+制）
+• ☆函数拟合/时间序列建模，指标函数拟合的目标是学习输入向量和期望向量之间的函数关系
+• ☆数据挖掘，其目标是从数据中发现隐藏的模式，也称知识发现。
+
+===PAGE 29===
+School of Management
+计算智能算法的应用
+进化计算：
+      数据挖掘
+      组合优化
+      故障诊断
+      分类
+      聚类
+      行程安排
+       时间序列逼近
+
+===PAGE 30===
+School of Management
+计算智能算法的应用
+人工免疫系统：
+       主要用于求解模式识别问题，完成分类任务和聚类数据，主要应用于异常
+检测如欺骗检测和计算机病毒检测
+
+===PAGE 31===
+School of Management
+计算智能算法的应用
+模糊系统：
+       应用于控制系统、车辆中的齿轮传输和制动系统、控制升降机、家用电器、
+控制交通信号以及其他应用。
+
+===PAGE 32===
+School of Management
+计算智能算法的应用
+群体智能：
+粒子群优化算法（函数近似、聚类、机械结构优化和求解方程组）
+蚁群优化算法（最短路径优化、电信网络中的路由优化、图着色、日程编排和
+求解二次指派问题）
+
+===PAGE 33===
+School of Management
+uKnowledge is a form of information, which construct the 
+foundation of intelligence
+uThe representation of knowlege, the reasoning of 
+knowledge and  the application of knowledge are the core of 
+artificial intelligence.
+uknowledge can be represent as resymbol, cognition is the  
+process of the symbol 
+Symbolic Intelligence
+
+===PAGE 34===
+School of Management
+Man-machine interface
+knowledge 
+acquisition
+Data base
+Explain 
+system
+Inference 
+engine
+Knowledge 
+base
+反向推理
+正向推理
+双向推理
+a traditional expert 
+system
+
+===PAGE 35===
+School of Management
+A typical 
+traditional 
+Expert System
+
+===PAGE 36===
+School of Management
+Fig.2 The CKDES prototype.
+a "knowledge 
+dictionary" is generated 
+during the knowledge-
+base load/compile 
+process.
+Dynamic Reorganization (DR) 
+is the technique applied to the 
+knowledge base, using the
+knowledge dictionary, to 
+handle the exceptions and
+anomalies that traditionally 
+have been handled in a 
+human-human interface.
+The Compiler/Knowledge Dictionary Expert 
+System (CKDES) Prototype can both 
+simplify and improve the organization and 
+reorganization of knowledge bases.
+
+===PAGE 37===
+School of Management
+ANN(artificial neural network)  expert system 
+Artificial neuron model
+
+===PAGE 38===
+School of Management
+
+===PAGE 39===
+School of Management
+The application of ANN expert system 
+
+===PAGE 40===
+School of Management
+Multi-BP expert system (MBPES) 
+
+===PAGE 41===
+School of Management
+Multi-BP expert system (MBPES) 
+
+===PAGE 42===
+School of Management
+Fuzzy Expert Systems
+Fuzzy Neural Network Expert System
+establish subordinating degree function
+indistinct logic computer
+defuzzification
+
+===PAGE 43===
+School of Management
+• 8.6.0 CPS白皮书
+• 8.6.1 HCPS
+
+===PAGE 44===
+School of Management
+• 8.7 工业物联网赋能工业制造业（公开）
+
+===PAGE 45===
+School of Management
+• 8.8 大数据和 AI 赋能,工业互联铺强国之路
+
+===PAGE 46===
+郑州大学·管理学院
+2026-12-8
+Digital Twin
+
+===PAGE 47===
+School of Management
+Digital Twin
+
+===PAGE 48===
+School of Management
+Digital Twin
+
+===PAGE 49===
+School of Management
+Digital Twin
+
+===PAGE 50===
+School of Management
+Digital Twin
+
+===PAGE 51===
+School of Management
+Digital Twin
+
+===PAGE 52===
+School of Management
+4. Digital Twin
+
+===PAGE 53===
+School of Management
+Digital Twin
+
+===PAGE 54===
+School of Management
+Digital Twin
+
+===PAGE 55===
+School of Management
+• 8.7 Digital Twin 白皮书
+• 8.14 What is Digital Twin_ How does it work_
+• 8.15 What is Digital Twin_
+
+===PAGE 56===
+School of Management
+• 8.8.1 清华大学-2020-2021年元宇宙发展研究报告
+• 8.8.2 元宇宙的未来猜想和投资机遇-中信证券-2021.11.01-163页
+
+===PAGE 57===
+School of Management
+• 8.9.0 20140101-周济-中国制造2025
+• 8.9.1 “网络协同制造和智能工厂”重点专项2021 年度项目申报指南建议
+
+===PAGE 58===
+School of Management
+• 8.16 中国低碳工业化战略研究总结报告
